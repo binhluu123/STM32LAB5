@@ -1,0 +1,5 @@
+schedular.c:14:6:SCH_Update_Tasks	4	static
+schedular.c:25:5:SCH_Add_Tasks	40	static
+schedular.c:70:5:SCH_Delete_Task	32	static
+schedular.c:103:6:SCH_Dispatch_Tasks	40	static
+schedular.c:116:5:Get_New_Task_ID	4	static
